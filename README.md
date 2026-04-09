@@ -2,6 +2,8 @@
 # Task Manager
 
 A simple Laravel task management application.
+- Demo: http://coalition-task-manager.furkanadiguzel.com/
+- Repo: https://github.com/furkan-adiguzel/coalition-task-manager
 
 ## Features
 - Create tasks
